@@ -1,0 +1,203 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body{
+    background: azure;
+    color:grey;
+    line-height: 1.6;;
+    
+}
+
+header{
+    background: white;
+    padding: 15px 5%;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+.navbar{
+    dispaly:flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo img{
+    height: 45px;
+    border-radius: 8px;
+    transition: transform 0.3s;
+}
+.logo img:hover {
+    transform:scale(1.1);
+}
+nav a{
+    margin: 0 15px;
+    text-decoration: none;
+    color: grey;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+nav a:hover {
+    color: cornflowerblue;
+}
+.auth a{
+    text-decoration: none;
+    margin-left: 15px;
+    padding:  8px 15px;
+    border-radius: 8px;
+    transition: all 0.3s;
+}
+.login{
+    color:darkslategray;
+}
+.signup{
+    background-color: blueviolet;
+    color:white;
+}
+.signup:hover {
+    background-color:darkmagenta;
+}
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(120deg,rgb(254, 253, 253),white);
+}
+.hero .tag{
+    color: cornflowerblue;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 14px;
+}
+.hero h1{
+    margin:10px 0;
+    font-size: 16px;
+
+}
+.hero p {
+    color: #555;
+    font-size: 16px;
+    max: width 600px;
+    margin:auto;
+}
+.journey {
+    padding: 60px 5%;
+}
+.journey-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:50px;
+    flex-wrap: wrap;
+}
+.journey-image img{
+    width: 100%;
+    max-width: 500px;
+    border-radius: 16px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+.journey-image img:hover {
+    transform:scale(1.03);
+}
+.journey-text h4{ 
+    color:dimgray;
+}
+.journey-text h2 {
+    font-size: 26px;
+    margin:10px 0;
+}
+.journey-text p{
+    color: dimgrey;
+}
+.stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap:25px;
+    margin-top: 20px;
+}
+.stat {
+    background: wheat;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    flex: 1 1 120px;
+    transition:transform 0.3s;
+}
+.stat:hover {
+    transform:translate(-5px);
+}
+.stat h3 {
+    color:cornflowerblue;
+}
+.partners {
+    text-align: center;
+    padding: 50px 0;
+    background: whitesmoke;
+}
+.partner-logos span {
+    margin:0 15px;
+    color: #555;
+    font-weight: 600;
+    display: inline-block;
+    transition:color 0.3s;
+
+}
+.partner-logos span:hover {
+    color:darkslateblue;
+}
+.roles{
+    padding: 70px 5%;
+    text-align: center;
+    background: white;
+}
+.roles h2{
+    font-size: 20px;
+}
+.roles p{
+    color:blue;
+    margin:10px auto 40px;
+    max-width: 600px;
+}
+.role-category {
+    margin-bottom: 50px;
+}
+.role-category h3{
+    color:black;
+    text-align: left;
+    margin-bottom: 15px;
+}
+.role-card {
+    background:#555;
+    border: 1px solid black;
+    border-radius: 10px;
+    padding:20px;
+    margin:10px 0;
+    transition: all 0.3s;
+}
+.role-card:hover{
+    background: whitesmoke;
+    transform: translate(-4px);
+}
+.open-positions {
+    display: inline-block;
+    margin-top: 20px;
+    background-color: darkorchid;
+    color:rebeccapurple;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: background 0.3s;
+}
+.open-positions:hover{
+    background-color: blue;
+}
+footer{
+    text-align: center;
+    padding:25px;
+    background:#555;
+    color:burlywood;
+    font-weight: 500;
+}
